@@ -1,0 +1,415 @@
+%CMF
+# %PSECTS Section
+# For each object file, details of its psects are enumerated here.
+# The begining of the section is indicated by %PSECTS.  The first
+# line indicates the name of the first object file, e.g.
+#    $foo.obj
+# Each line that follows describes a psect in that object file, until
+# the next object file.  The lines that describe a psect have the
+# format:
+#    <psect name> <class name> <space> <link address> <load addresses> <length> <delta> <reloc>
+# All addresses and the length are given in unqualified hexadecimal
+# in delta units.  Any other numeric values are decimal.
+%PSECTS
+$build/default/debug/_ext/1472/Lab8ServoControl01.o
+code CODE 0 8 8 10B 2 1
+resetVect CODE 0 0 0 1 2 1
+isrVect CODE 0 4 4 1 2 1
+config CONFIG 4 2007 2007 2 2 1
+# %UNUSED Section
+# This section enumerates the unused ranges of each CLASS. Each entry
+# is described on a single line as follows:
+#    <class name> <range> <delta>
+# Addresses given in the range are in hexadecimal and units of delta.
+%UNUSED
+RAM 20-6F 1
+RAM A0-EF 1
+RAM 120-16F 1
+BANK0 20-6F 1
+BANK1 A0-EF 1
+BANK2 120-16F 1
+CONST 1-3 2
+CONST 5-7 2
+CONST 113-FFF 2
+ENTRY 1-3 2
+ENTRY 5-7 2
+ENTRY 113-FFF 2
+IDLOC 2000-2003 2
+CODE 1-3 2
+CODE 5-7 2
+CODE 113-FFF 2
+SFR0 2-7 1
+SFR0 A-F 1
+COMMON 70-7F 1
+EEDATA 2100-21FF 2
+STRCODE 1-3 2
+STRCODE 5-7 2
+STRCODE 113-FFF 2
+STRING 1-3 2
+STRING 5-7 2
+STRING 113-FFF 2
+# %LINETAB Section
+# This section enumerates the file/line to address mappings.
+# The beginning of the section is indicated by %LINETAB.
+# The first line indicates the name of the first object file, e.g.
+#   $foo.obj
+# Each line that follows describes a single mapping until the next
+# object file.  Mappings have the following format:
+#    <address> <psect name> <class name> ><line number>:<file name>
+# The address is absolute and given given in unqualified hex 
+# in delta units of the psect. All mappings within an object file
+# are in ascending order of addresses.
+# All other numeric values are in decimal.
+%LINETAB
+$build/default/debug/_ext/1472/Lab8ServoControl01.o
+4 isrVect CODE >41:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+0 resetVect CODE >38:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+8 code CODE >48:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+9 code CODE >49:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A code CODE >50:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B code CODE >51:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C code CODE >52:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D code CODE >53:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E code CODE >54:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F code CODE >55:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+10 code CODE >58:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+11 code CODE >59:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+12 code CODE >60:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+13 code CODE >64:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+14 code CODE >65:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+15 code CODE >68:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+16 code CODE >69:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+17 code CODE >73:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+18 code CODE >74:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+19 code CODE >75:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+1A code CODE >76:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+1B code CODE >77:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+1C code CODE >80:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+1D code CODE >81:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+1E code CODE >82:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+1F code CODE >83:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+20 code CODE >84:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+21 code CODE >85:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+22 code CODE >86:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+23 code CODE >87:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+24 code CODE >90:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+25 code CODE >91:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+26 code CODE >92:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+27 code CODE >93:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+28 code CODE >94:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+29 code CODE >95:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+2A code CODE >96:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+2B code CODE >97:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+2C code CODE >98:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+2D code CODE >99:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+2E code CODE >102:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+2F code CODE >103:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+30 code CODE >130:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+31 code CODE >131:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+32 code CODE >132:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+33 code CODE >134:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+34 code CODE >135:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+35 code CODE >136:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+36 code CODE >138:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+37 code CODE >139:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+38 code CODE >141:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+39 code CODE >142:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+3A code CODE >144:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+3B code CODE >145:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+3C code CODE >146:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+3D code CODE >158:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+3E code CODE >159:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+3F code CODE >162:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+40 code CODE >163:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+41 code CODE >165:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+42 code CODE >173:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+43 code CODE >174:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+44 code CODE >175:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+45 code CODE >176:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+46 code CODE >179:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+47 code CODE >180:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+48 code CODE >182:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+49 code CODE >183:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+4A code CODE >185:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+4B code CODE >186:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+4C code CODE >188:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+4D code CODE >189:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+4E code CODE >191:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+4F code CODE >192:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+50 code CODE >201:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+51 code CODE >202:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+52 code CODE >206:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+53 code CODE >207:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+54 code CODE >208:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+55 code CODE >211:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+56 code CODE >212:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+57 code CODE >213:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+58 code CODE >216:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+59 code CODE >217:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+5A code CODE >218:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+5B code CODE >221:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+5C code CODE >222:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+5D code CODE >223:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+5E code CODE >226:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+5F code CODE >227:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+60 code CODE >228:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+61 code CODE >242:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+62 code CODE >243:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+63 code CODE >244:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+64 code CODE >245:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+65 code CODE >246:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+66 code CODE >247:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+67 code CODE >248:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+68 code CODE >249:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+69 code CODE >250:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+6A code CODE >251:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+6B code CODE >252:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+6C code CODE >253:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+6D code CODE >254:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+6E code CODE >255:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+6F code CODE >256:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+70 code CODE >257:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+71 code CODE >258:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+72 code CODE >259:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+73 code CODE >260:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+74 code CODE >261:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+75 code CODE >262:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+76 code CODE >263:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+77 code CODE >264:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+78 code CODE >265:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+79 code CODE >266:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+7A code CODE >267:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+7B code CODE >268:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+7C code CODE >269:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+7D code CODE >270:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+7E code CODE >271:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+7F code CODE >272:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+80 code CODE >273:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+81 code CODE >274:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+82 code CODE >281:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+83 code CODE >282:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+84 code CODE >283:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+85 code CODE >284:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+86 code CODE >286:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+87 code CODE >287:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+88 code CODE >288:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+89 code CODE >289:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+8A code CODE >291:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+8B code CODE >292:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+8C code CODE >293:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+8D code CODE >294:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+8E code CODE >296:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+8F code CODE >297:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+90 code CODE >298:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+91 code CODE >299:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+92 code CODE >301:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+93 code CODE >302:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+94 code CODE >303:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+95 code CODE >304:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+96 code CODE >306:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+97 code CODE >307:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+98 code CODE >308:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+99 code CODE >309:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+9A code CODE >311:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+9B code CODE >312:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+9C code CODE >313:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+9D code CODE >314:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+9E code CODE >316:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+9F code CODE >317:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A0 code CODE >318:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A1 code CODE >319:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A2 code CODE >321:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A3 code CODE >322:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A4 code CODE >323:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A5 code CODE >324:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A6 code CODE >326:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A7 code CODE >327:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A8 code CODE >328:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+A9 code CODE >329:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+AA code CODE >331:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+AB code CODE >332:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+AC code CODE >333:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+AD code CODE >334:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+AE code CODE >336:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+AF code CODE >337:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B0 code CODE >338:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B1 code CODE >339:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B2 code CODE >341:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B3 code CODE >342:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B4 code CODE >343:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B5 code CODE >344:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B6 code CODE >346:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B7 code CODE >347:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B8 code CODE >348:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+B9 code CODE >349:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+BA code CODE >351:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+BB code CODE >352:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+BC code CODE >353:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+BD code CODE >354:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+BE code CODE >356:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+BF code CODE >357:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C0 code CODE >358:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C1 code CODE >359:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C2 code CODE >361:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C3 code CODE >362:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C4 code CODE >363:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C5 code CODE >364:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C6 code CODE >366:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C7 code CODE >367:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C8 code CODE >368:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+C9 code CODE >369:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+CA code CODE >371:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+CB code CODE >372:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+CC code CODE >373:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+CD code CODE >374:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+CE code CODE >376:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+CF code CODE >377:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D0 code CODE >378:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D1 code CODE >379:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D2 code CODE >381:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D3 code CODE >382:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D4 code CODE >383:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D5 code CODE >384:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D6 code CODE >386:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D7 code CODE >387:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D8 code CODE >388:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+D9 code CODE >389:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+DA code CODE >391:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+DB code CODE >392:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+DC code CODE >393:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+DD code CODE >394:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+DE code CODE >396:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+DF code CODE >397:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E0 code CODE >398:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E1 code CODE >399:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E2 code CODE >401:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E3 code CODE >402:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E4 code CODE >403:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E5 code CODE >404:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E6 code CODE >406:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E7 code CODE >407:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E8 code CODE >408:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+E9 code CODE >409:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+EA code CODE >411:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+EB code CODE >412:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+EC code CODE >413:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+ED code CODE >414:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+EE code CODE >416:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+EF code CODE >417:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F0 code CODE >418:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F1 code CODE >419:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F2 code CODE >421:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F3 code CODE >422:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F4 code CODE >423:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F5 code CODE >424:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F6 code CODE >426:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F7 code CODE >427:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F8 code CODE >428:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+F9 code CODE >429:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+FA code CODE >431:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+FB code CODE >432:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+FC code CODE >433:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+FD code CODE >434:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+FE code CODE >436:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+FF code CODE >437:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+100 code CODE >438:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+101 code CODE >439:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+102 code CODE >445:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+103 code CODE >446:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+104 code CODE >447:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+105 code CODE >448:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+106 code CODE >449:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+107 code CODE >450:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+108 code CODE >451:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+109 code CODE >452:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+10A code CODE >453:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+10B code CODE >454:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+10C code CODE >460:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+10D code CODE >461:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+10E code CODE >462:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+10F code CODE >464:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+110 code CODE >465:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+111 code CODE >466:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+112 code CODE >467:C:\Users\alexi\MPLABXProjects\FIRSTEIGHGTHPROJECT/Lab8ServoControl01.asm
+# %SYMTAB Section
+# An enumeration of all symbols in the program.
+# The beginning of the section is indicated by %SYMTAB.
+# Each line describes a single symbol as follows:
+#    <label> <value> [-]<load-adj> <class> <space> <psect> <file-name>
+# The value and load-adj are both in unqualified hexadecimal.
+# All other numeric values are in decimal.  The load-adj is the
+# quantity one needs to add to the symbol value in order to obtain the load
+# address of the symbol.  This value may be signed. If the symbol
+# was defined in a psect then <psect> will be "-". File-name
+# is the name of the object file in which the symbol was defined.
+%SYMTAB
+__Hspace_0 226 0 ABS 0 - -
+__Hspace_1 0 0 ABS 0 - -
+__Hspace_3 0 0 ABS 0 - -
+__Hspace_4 4010 0 ABS 0 - -
+__HisrVect A 0 CODE 0 isrVect -
+__Hudata_bank0 226 0 ABS 0 udata_bank0 -
+__Hudata_bank1 226 0 ABS 0 udata_bank1 -
+__Hudata_bank2 226 0 ABS 0 udata_bank2 -
+__L__absolute__ 0 0 ABS 0 __absolute__ -
+__Hedata 226 0 ABS 0 edata -
+__Hudata 226 0 ABS 0 udata -
+__Hconfig 4012 0 CONFIG 4 config -
+__Ledata 226 0 ABS 0 edata -
+__Ludata 226 0 ABS 0 udata -
+__Hcode 226 0 CODE 0 code -
+__Hdata 226 0 ABS 0 data -
+__Lcode 10 0 CODE 0 code -
+__Ldata 226 0 ABS 0 data -
+__S0 0 0 ABS 0 - -
+__S1 0 0 ABS 0 - -
+__S3 0 0 ABS 0 - -
+__Lconfig 0 0 CONFIG 4 config -
+__Lspace_0 0 0 ABS 0 - -
+__Lspace_1 0 0 ABS 0 - -
+__Lspace_3 0 0 ABS 0 - -
+__Lspace_4 0 0 ABS 0 - -
+__LisrVect 8 0 CODE 0 isrVect -
+__HresetVect 2 0 CODE 0 resetVect -
+__Ludata_bank0 226 0 ABS 0 udata_bank0 -
+__Ludata_bank1 226 0 ABS 0 udata_bank1 -
+__Ludata_bank2 226 0 ABS 0 udata_bank2 -
+__H__absolute__ 0 0 ABS 0 __absolute__ -
+__LresetVect 0 0 CODE 0 resetVect -
+__Hudata_shr 226 0 ABS 0 udata_shr -
+__Ludata_shr 226 0 ABS 0 udata_shr -
+# %SPLITSTAB Section
+# This section enumerates all the psect splits performed by the assembler.
+# The beginning of the section is indicated by %SPLITSTAB.
+# Each line is a record a particular split, where the parent psect is on
+# the left and the child on the right.  Note that a child psect is always
+# split form the top of the parent psect. All splits from a given parent
+# are listed in the order in which they occurred.
+%SPLITSTAB
+# %DABS Section
+# This section contains a table of all usuage of the assember
+# directive DABS in the program. Each line has the following format:
+#   <name> <space> <address> <size>
+# If the DABS was originally labelled then that shall be <name>,
+# otherwise name will be "-".  The <space> number is in decimal.
+# <address> and <size> are in byte units as unqaulified hexadecimal
+%DABS
+# %SEGMENTS Section
+# This sections enumerates the segments of the program.  Each segment
+# is described on a single line as follows:
+#    <name> <space> <link address> <file address> <size> <delta>
+# Addresses and size are in unqualified hexadecimal.  The link address
+# and size are in units of delta. The file address is in units of bytes.
+# All other numeric quantities are in decimal.
+%SEGMENTS
+code 0 8 10 10B 2
+resetVect 0 0 0 1 2
+isrVect 0 4 8 1 2
+# %NOTES Section
+# This section contains data of all the note-psects.  The beginning of the section
+# is indicated by %NOTES. The first line indicates the name and decimal
+# byte-length of the first note-psect, e.g.
+#   $codecov_info_hdr 16
+# Each line that follows contains the byte-data of the psect in hexadecimal as a
+# space-separated list. These lines are limited to 16 bytes of data.
+%NOTES
