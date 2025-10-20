@@ -1,7 +1,7 @@
 
 
 Microchip MPLAB XC8 Assembler V3.10 build 20250813170317 
-                                                                                                           Sun Oct 19 21:42:18 2025
+                                                                                                           Mon Oct 20 14:04:43 2025
 
 
      1                           	processor	16F883
@@ -2231,42 +2231,42 @@ Microchip MPLAB XC8 Assembler V3.10 build 20250813170317
   2225                           ;HIGH, this makes it so for X "TIME" PORTB will have a high signal
   2226                           ;which here will correspond to our PULSE WIDTH.
   2227                           
-  2228     0082  3007               	movlw	7
+  2228     0082  3040               	movlw	64
   2229     0083  00A3               	movwf	35
   2230     0084  1406               	bsf	6,0
   2231     0085  2902               	goto	PW_DELAY
   2232     0086                     POS_2:
-  2233     0086  3008               	movlw	8
+  2233     0086  3040               	movlw	64
   2234     0087  00A3               	movwf	35
   2235     0088  1406               	bsf	6,0
   2236     0089  2902               	goto	PW_DELAY
   2237     008A                     POS_3:
-  2238     008A  3010               	movlw	16
+  2238     008A  3040               	movlw	64
   2239     008B  00A3               	movwf	35
   2240     008C  1406               	bsf	6,0
   2241     008D  2902               	goto	PW_DELAY
   2242     008E                     POS_4:
-  2243     008E  3018               	movlw	24
+  2243     008E  3040               	movlw	64
   2244     008F  00A3               	movwf	35
   2245     0090  1406               	bsf	6,0
   2246     0091  2902               	goto	PW_DELAY
   2247     0092                     POS_5:
-  2248     0092  3020               	movlw	32
+  2248     0092  3040               	movlw	64
   2249     0093  00A3               	movwf	35
   2250     0094  1406               	bsf	6,0
   2251     0095  2902               	goto	PW_DELAY
   2252     0096                     POS_6:
-  2253     0096  3028               	movlw	40
+  2253     0096  3040               	movlw	64
   2254     0097  00A3               	movwf	35
   2255     0098  1406               	bsf	6,0
   2256     0099  2902               	goto	PW_DELAY
   2257     009A                     POS_7:
-  2258     009A  3030               	movlw	48
+  2258     009A  3040               	movlw	64
   2259     009B  00A3               	movwf	35
   2260     009C  1406               	bsf	6,0
   2261     009D  2902               	goto	PW_DELAY
   2262     009E                     POS_8:
-  2263     009E  3038               	movlw	56
+  2263     009E  3040               	movlw	64
   2264     009F  00A3               	movwf	35
   2265     00A0  1406               	bsf	6,0
   2266     00A1  2902               	goto	PW_DELAY
@@ -2489,7 +2489,7 @@ Microchip MPLAB XC8 Assembler V3.10 build 20250813170317
 
 
 Microchip Technology PIC Macro Assembler V3.10 build 20250813170317 
-Symbol Table                                                                                               Sun Oct 19 21:42:18 2025
+Symbol Table                                                                                               Mon Oct 20 14:04:43 2025
 
                           PCL 0002                            PR2 0092                           MAIN 003D  
                          IOCB 0096                           PIE1 008C                           PIR1 000C  

@@ -278,42 +278,42 @@ SERVO_POSITION:
 ;HIGH, this makes it so for X "TIME" PORTB will have a high signal
 ;which here will correspond to our PULSE WIDTH.
 POS_1:
-    MOVLW 0x07
+    MOVLW 0x40
     MOVWF TIME
     BSF PORTB,0
     GOTO PW_DELAY
 POS_2:
-    MOVLW 0x08
+    MOVLW 0x40
     MOVWF TIME
     BSF PORTB,0
     GOTO PW_DELAY
 POS_3:
-    MOVLW 0x10
+    MOVLW 0x40
     MOVWF TIME
     BSF PORTB,0
     GOTO PW_DELAY
 POS_4:
-    MOVLW 0x18
+    MOVLW 0x40
     MOVWF TIME
     BSF PORTB,0
     GOTO PW_DELAY
 POS_5:
-    MOVLW 0x20
+    MOVLW 0x40
     MOVWF TIME
     BSF PORTB,0
     GOTO PW_DELAY
 POS_6:
-    MOVLW 0x28
+    MOVLW 0x40
     MOVWF TIME
     BSF PORTB,0
     GOTO PW_DELAY
 POS_7:
-    MOVLW 0x30
+    MOVLW 0x40
     MOVWF TIME
     BSF PORTB,0
     GOTO PW_DELAY
 POS_8:
-    MOVLW 0x38
+    MOVLW 0x40
     MOVWF TIME
     BSF PORTB,0
     GOTO PW_DELAY
